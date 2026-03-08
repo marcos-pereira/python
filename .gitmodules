@@ -4,7 +4,7 @@
         branch = v3.0
 [submodule "cpp"]
 	path = cpp
-	url =  https://github.com/dqrobotics/cpp
+	url =  https://github.com/marcos-pereira/cpp
 	branch = master
 [submodule "interfaces/cpp-interface-json11"]
 	path = interfaces/cpp-interface-json11
